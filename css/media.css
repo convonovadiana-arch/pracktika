@@ -1,0 +1,144 @@
+@media (min-width: 768px) and (max-width: 1200px) {
+    section {
+        margin-bottom: 50px;
+    }
+
+    .header {
+        margin-bottom: 50px;
+    }
+
+    .logo img {
+        height: 36px;
+    }
+
+    nav {
+        margin-left: 0;
+    }
+
+    .header__top {
+        justify-content: center;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .header__menu {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .banner {
+        text-align: center;
+        padding: 35px 0 45px;
+    }
+
+    .banner__left,
+    .banner__right {
+        width: 100%;
+    }
+
+    .banner__right {
+        margin-top: 25px;
+        flex-direction: row;
+    }
+
+    .banner__img-box {
+        width: 50%;
+    }
+
+    .about__card {
+        width: 100%;
+    }
+
+    .line-item {
+        width: calc(50% - 10px);
+    }
+
+    .wrap-item {
+        width: 100%;
+    }
+
+    .wrap__item {
+        width: calc(50% - 12px);
+    }
+
+    .footer__main-link,
+    .footer__add-link {
+        width: 47%;
+    }
+
+    .footer__form {
+        width: 100%;
+    }
+}
+
+@media (min-width: 320px) and (max-width: 767px) {
+    html {
+        scroll-padding-top: 130px;
+    }
+
+    .up {
+        display: none;
+    }
+
+    section,
+    .header {
+        margin-bottom: 40px;
+    }
+
+    .logo img {
+        height: 30px;
+    }
+
+    nav {
+        margin-left: 0;
+    }
+
+    .header__top {
+        justify-content: center;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header__menu {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .menu-link {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+
+    .banner {
+        padding: 30px 0 35px;
+    }
+
+    .banner__left,
+    .banner__right {
+        width: 100%;
+        text-align: center;
+    }
+
+    .banner__right {
+        margin-top: 24px;
+    }
+
+    .about__card,
+    .line-item,
+    .wrap-item,
+    .wrap__item {
+        width: 100%;
+    }
+
+    .footer__inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+    }
+
+    .footer__main-link,
+    .footer__add-link,
+    .footer__form {
+        width: 100%;
+    }
+}
