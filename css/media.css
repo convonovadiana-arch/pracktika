@@ -31,18 +31,12 @@
         padding: 35px 0 45px;
     }
 
-    .banner__left,
-    .banner__right {
+    .banner__left {
         width: 100%;
     }
 
     .banner__right {
-        margin-top: 25px;
-        flex-direction: row;
-    }
-
-    .banner__img-box {
-        width: 50%;
+        display: none;
     }
 
     .about__card {
@@ -111,16 +105,15 @@
 
     .banner {
         padding: 30px 0 35px;
-    }
-
-    .banner__left,
-    .banner__right {
-        width: 100%;
         text-align: center;
     }
 
+    .banner__left {
+        width: 100%;
+    }
+
     .banner__right {
-        margin-top: 24px;
+        display: none;
     }
 
     .about__card,
@@ -142,3 +135,4 @@
         width: 100%;
     }
 }
+
